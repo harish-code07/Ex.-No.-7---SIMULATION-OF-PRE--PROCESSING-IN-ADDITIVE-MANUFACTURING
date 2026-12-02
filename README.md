@@ -1,4 +1,4 @@
-# Ex. No.6.1  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
+# Ex. No.6.2  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
 ### DATE: 02/12/2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
@@ -39,9 +39,12 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-<img width="1920" height="1080" alt="Screenshot (168)" src="https://github.com/user-attachments/assets/ef06cee6-2561-4c5f-872c-17600ccefc5f" />
-<img width="1920" height="1080" alt="Screenshot (169)" src="https://github.com/user-attachments/assets/cdf024e5-1953-46f9-81f8-65cd2ba8dd40" />
-<img width="1920" height="1080" alt="Screenshot (170)" src="https://github.com/user-attachments/assets/9ddd5ff5-1df0-43bf-aec1-82c3954fa2bb" />
+<img width="1920" height="1080" alt="Screenshot (171)" src="https://github.com/user-attachments/assets/bd115528-736c-41e4-9d0d-fbdb6f4ab266" />
+<img width="1920" height="1080" alt="Screenshot (172)" src="https://github.com/user-attachments/assets/c3d4888c-ebf1-4c98-b817-96d172b35006" />
+<img width="1920" height="1080" alt="Screenshot (173)" src="https://github.com/user-attachments/assets/c69d0255-cfb6-4a61-bc67-6a361f96f7c1" />
+<img width="1920" height="1080" alt="Screenshot (174)" src="https://github.com/user-attachments/assets/caa0db83-7a4d-4cca-9515-6b99ccbd4838" />
+<img width="1920" height="1080" alt="Screenshot (175)" src="https://github.com/user-attachments/assets/a4c03527-9cdf-4e1e-9ae0-8f71476eb77b" />
+<img width="1920" height="1080" alt="Screenshot (176)" src="https://github.com/user-attachments/assets/2b336042-0cdc-4676-8aee-f027cc56522d" />
 
 
 ## Output:
